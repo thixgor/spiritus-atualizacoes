@@ -1,0 +1,33 @@
+{
+ "versao": "20261215-spiritus18",
+ "pasta": "versoes/20261215-spiritus18/",
+ "data": "15/12/2026",
+ "mudancas": [
+  "Sistema de atualizações: aviso ao ligar, /update (Dono/Gerente) e o SpiritusMC atualiza tudo e reabre sozinho, tudo assinado pelo SpiritDEV",
+  "A rede avisa quando algum servidor está com o plugin desatualizado (mesmo desligado) e corrige com um clique ou /update sincronizar",
+  "Contas originais: quem troca de nick na Mojang entra com o nick novo e leva estatísticas, cargo, coins, amigos, clã e cosméticos",
+  "Verificação automática de conta original (sem /premium) e /spiritusauth renomear para a equipe",
+  "SpiritusMC: opções de evento de Natal e dia/noite pelo horário de Brasília (vale na rede toda, sem reiniciar)",
+  "SpiritusMC: modo terminal para VPS Linux sem tela (liga um por vez, controla a RAM, salas dormem)",
+  "SpiritusMC no Windows recompilado (bem menos alarme falso do Windows Defender)",
+  "Build Battle: bots com milhares de construções diferentes por tema, voando em volta e votando pela construção"
+ ],
+ "arquivos": {
+  "SpiritusPlugin.jar": {
+   "sha256": "9fa41c6edbf5f3baaaa0adf7db9a7254b604cd1b704c2a7752c2032cf7972fa8",
+   "tamanho": 3382605
+  },
+  "SpiritusProxy.jar": {
+   "sha256": "c27bf39d336704a99046f28961a2fbb3d9c17847b60818d21968f61f72a06180",
+   "tamanho": 3516704
+  },
+  "SpiritusMC.exe": {
+   "sha256": "f9fbf1b845d5e4dd6111ef665880e1b2d0590e1ad6365238dacf4eadb8c92302",
+   "tamanho": 9338232
+  },
+  "SpiritusMC-linux": {
+   "sha256": "3e0f44dcec96c860a9db4fdd00a96f6a5bcabb5c7409cfa7e59671a12aeca0e9",
+   "tamanho": 13789088
+  }
+ }
+}
