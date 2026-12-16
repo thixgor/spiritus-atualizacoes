@@ -1,5 +1,9 @@
 # O que mudou em cada versão
 
+## 20261215-spiritus20 (15/12/2026)
+- Login: quem está no Minecraft original e caiu como pirata (falha na verificação da Mojang) não fica mais preso como pirata por horas: ao entrar de novo, a rede confere pela Mojang outra vez
+- Login: novo /original na tela de login para quem está no Minecraft original e caiu como pirata (sai e, ao entrar de novo, entra verificado, sem senha e com a skin)
+
 ## 20261215-spiritus19 (15/12/2026)
 - Segurança: quem entra pelo Minecraft pirata usando o nick de uma conta original agora sempre precisa da senha (antes a sessão por IP deixava entrar)
 - Conta que já entrou pelo original fica travada no original: pirata não entra nela nem sabendo a senha
