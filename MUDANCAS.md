@@ -1,5 +1,8 @@
 # O que mudou em cada versão
 
+## 20261216-spiritus23 (16/12/2026)
+- Melhoria geral no sistema de bots do Bed Wars e Sky Wars
+
 ## 20261216-spiritus22 (16/12/2026)
 - Correção de bugs e melhorias
 

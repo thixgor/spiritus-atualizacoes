@@ -1,11 +1,18 @@
 {
- "versao": "20261216-spiritus22",
- "pasta": "versoes/20261216-spiritus22/",
+ "versao": "20261216-spiritus23",
+ "pasta": "versoes/20261216-spiritus23/",
  "data": "16/12/2026",
  "mudancas": [
-  "Correção de bugs e melhorias"
+  "Melhoria geral no sistema de bots do Bed Wars e Sky Wars"
  ],
  "historico": [
+  {
+   "versao": "20261216-spiritus23",
+   "data": "16/12/2026",
+   "mudancas": [
+    "Melhoria geral no sistema de bots do Bed Wars e Sky Wars"
+   ]
+  },
   {
    "versao": "20261216-spiritus22",
    "data": "16/12/2026",
@@ -63,19 +70,19 @@
  ],
  "arquivos": {
   "SpiritusPlugin.jar": {
-   "sha256": "88c00fc0f3aa48277c5304f501567ed3b9d60c746d703bc06de6d49837612a87",
-   "tamanho": 3398463
+   "sha256": "9560bb4364346031d006531bb913e46ba32f41a81c7f30238a79201faecd0a10",
+   "tamanho": 3406330
   },
   "SpiritusProxy.jar": {
-   "sha256": "1302ab67559ce7bbdb8f446112cba8acbe87ed45f339519889546211c8423ae1",
-   "tamanho": 3527242
+   "sha256": "698ce0e45930a48609d54c9f7b0f143d2f6f417cafd4a16013da6a5673ad21d8",
+   "tamanho": 3527273
   },
   "SpiritusMC.exe": {
-   "sha256": "f5c7c0b3b2651d11f9b3e7f2decca77f19ada9cbef21149aa3257c932a44e35b",
+   "sha256": "30c33001da891faaec59f15b07aef97e3936c307c9bf7cf88ff4da7dd50f2634",
    "tamanho": 9384312
   },
   "SpiritusMC-linux": {
-   "sha256": "21074ed3644b4836cad0b60b62e42f7493ebb79c181d1a14737d0d9a5dd896de",
+   "sha256": "5e7d0bc2b4fdeaf5ae3d846e9ab515fbb8500968bcdc3c519c3422a3c698beeb",
    "tamanho": 13834272
   }
  },
