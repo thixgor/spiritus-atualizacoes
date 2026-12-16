@@ -1,5 +1,9 @@
 # O que mudou em cada versão
 
+## 20261215-spiritus21 (15/12/2026)
+- Login: nick de conta original (Minecraft comprado) agora só entra pelo Minecraft original; pirata com esse nick é recusado com o aviso para usar outro nick (opção login.original-only no config do proxy)
+- Login: conta criada no Minecraft pirata continua de quem a criou, mesmo se alguém comprar ou trocar o nick de uma conta original para o mesmo nome; o dono de verdade liga as duas com /premium depois de entrar com a senha
+
 ## 20261215-spiritus20 (15/12/2026)
 - Login: quem está no Minecraft original e caiu como pirata (falha na verificação da Mojang) não fica mais preso como pirata por horas: ao entrar de novo, a rede confere pela Mojang outra vez
 - Login: novo /original na tela de login para quem está no Minecraft original e caiu como pirata (sai e, ao entrar de novo, entra verificado, sem senha e com a skin)

@@ -1,12 +1,20 @@
 {
- "versao": "20261215-spiritus20",
- "pasta": "versoes/20261215-spiritus20/",
+ "versao": "20261215-spiritus21",
+ "pasta": "versoes/20261215-spiritus21/",
  "data": "15/12/2026",
  "mudancas": [
-  "Login: quem está no Minecraft original e caiu como pirata (falha na verificação da Mojang) não fica mais preso como pirata por horas: ao entrar de novo, a rede confere pela Mojang outra vez",
-  "Login: novo /original na tela de login para quem está no Minecraft original e caiu como pirata (sai e, ao entrar de novo, entra verificado, sem senha e com a skin)"
+  "Login: nick de conta original (Minecraft comprado) agora só entra pelo Minecraft original; pirata com esse nick é recusado com o aviso para usar outro nick (opção login.original-only no config do proxy)",
+  "Login: conta criada no Minecraft pirata continua de quem a criou, mesmo se alguém comprar ou trocar o nick de uma conta original para o mesmo nome; o dono de verdade liga as duas com /premium depois de entrar com a senha"
  ],
  "historico": [
+  {
+   "versao": "20261215-spiritus21",
+   "data": "15/12/2026",
+   "mudancas": [
+    "Login: nick de conta original (Minecraft comprado) agora só entra pelo Minecraft original; pirata com esse nick é recusado com o aviso para usar outro nick (opção login.original-only no config do proxy)",
+    "Login: conta criada no Minecraft pirata continua de quem a criou, mesmo se alguém comprar ou trocar o nick de uma conta original para o mesmo nome; o dono de verdade liga as duas com /premium depois de entrar com a senha"
+   ]
+  },
   {
    "versao": "20261215-spiritus20",
    "data": "15/12/2026",
@@ -49,19 +57,19 @@
  ],
  "arquivos": {
   "SpiritusPlugin.jar": {
-   "sha256": "ffe29a7dfc341c40a8239a1ad92606468d83ed623a1992d955cafffad1077d72",
-   "tamanho": 3396532
+   "sha256": "b903ff8e626ba98c513d7ffcc57f7561d9ddc457617037ef5a7afa3985af5bf2",
+   "tamanho": 3396687
   },
   "SpiritusProxy.jar": {
-   "sha256": "8a88cc845a6da30ee424765868315ee79bcede16914b3620a248467a32e5f503",
-   "tamanho": 3524650
+   "sha256": "d856ba3edbaa1f5dae8658c674d5c903ea86982d5c08ae730b2b51faca78c03e",
+   "tamanho": 3526704
   },
   "SpiritusMC.exe": {
-   "sha256": "7b09b7fc519a385bbe49cfd00f7fdb29dd659b1c8c707a38f9a32d87c2b861ed",
-   "tamanho": 9380216
+   "sha256": "de743cd81880df7c96dc5c0b2c5bfa3c2ef90eceb42b7aa0566ae5a0688589da",
+   "tamanho": 9384312
   },
   "SpiritusMC-linux": {
-   "sha256": "23dbc6db4d9aad2d8a2064514ee3d24e61beaded7d5b521fdc189ff5f4458301",
+   "sha256": "fa97bf540e0e5c3b01e69add53e0acca52f605a3b90196fd9e533e1262acb4bd",
    "tamanho": 13834272
   }
  },
