@@ -1,5 +1,18 @@
 # O que mudou em cada versão
 
+## 20261215-spiritus19 (15/12/2026)
+- Segurança: quem entra pelo Minecraft pirata usando o nick de uma conta original agora sempre precisa da senha (antes a sessão por IP deixava entrar)
+- Conta que já entrou pelo original fica travada no original: pirata não entra nela nem sabendo a senha
+- Corrigido: reconectar rápido podia deixar o jogador sem login
+- Corrigido: o título da tela de confirmação do registro (lã verde) aparecia cortado; títulos longos de menus agora se ajustam sem cortar palavras
+- Log de atualização: o que mudou aparece no console de todos os servidores e do proxy, no /update e no SpiritusMC
+- Lobby: a cabeça do Discord agora alterna entre as redes da identidade (Discord, Instagram, X, YouTube e TikTok), o holograma muda junto e clicar nela manda o link clicável no chat
+- Sky Wars: a picareta de escolher kit não gasta mais nem quebra ao bater ou quebrar blocos (sala de espera e cabines)
+- Sky Wars: clicar na picareta dentro da cabine abre o menu de kit sem fechar sozinho nem ficar piscando
+- Motor da rede atualizado (Spiritus e SpiritusCord 20261215a): anti-crash mais completo nos servidores e no proxy, bloqueio de pacote compactado gigante no proxy e hologramas/NPCs aparecendo certo para quem acabou de entrar
+- As atualizações agora também trazem o motor (spiritus.jar e SpiritusCord.jar): ele fica esperando e entra sozinho quando cada servidor ligar pelo SpiritusMC (o anterior fica guardado)
+- Correções de bugs e melhorias
+
 ## 20261215-spiritus18 (15/12/2026)
 - Sistema de atualizações: aviso ao ligar, /update (Dono/Gerente) e o SpiritusMC atualiza tudo e reabre sozinho, tudo assinado pelo SpiritDEV
 - A rede avisa quando algum servidor está com o plugin desatualizado (mesmo desligado) e corrige com um clique ou /update sincronizar

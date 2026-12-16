@@ -1,33 +1,83 @@
 {
- "versao": "20261215-spiritus18",
- "pasta": "versoes/20261215-spiritus18/",
+ "versao": "20261215-spiritus19",
+ "pasta": "versoes/20261215-spiritus19/",
  "data": "15/12/2026",
  "mudancas": [
-  "Sistema de atualizações: aviso ao ligar, /update (Dono/Gerente) e o SpiritusMC atualiza tudo e reabre sozinho, tudo assinado pelo SpiritDEV",
-  "A rede avisa quando algum servidor está com o plugin desatualizado (mesmo desligado) e corrige com um clique ou /update sincronizar",
-  "Contas originais: quem troca de nick na Mojang entra com o nick novo e leva estatísticas, cargo, coins, amigos, clã e cosméticos",
-  "Verificação automática de conta original (sem /premium) e /spiritusauth renomear para a equipe",
-  "SpiritusMC: opções de evento de Natal e dia/noite pelo horário de Brasília (vale na rede toda, sem reiniciar)",
-  "SpiritusMC: modo terminal para VPS Linux sem tela (liga um por vez, controla a RAM, salas dormem)",
-  "SpiritusMC no Windows recompilado (bem menos alarme falso do Windows Defender)",
-  "Build Battle: bots com milhares de construções diferentes por tema, voando em volta e votando pela construção"
+  "Segurança: quem entra pelo Minecraft pirata usando o nick de uma conta original agora sempre precisa da senha (antes a sessão por IP deixava entrar)",
+  "Conta que já entrou pelo original fica travada no original: pirata não entra nela nem sabendo a senha",
+  "Corrigido: reconectar rápido podia deixar o jogador sem login",
+  "Corrigido: o título da tela de confirmação do registro (lã verde) aparecia cortado; títulos longos de menus agora se ajustam sem cortar palavras",
+  "Log de atualização: o que mudou aparece no console de todos os servidores e do proxy, no /update e no SpiritusMC",
+  "Lobby: a cabeça do Discord agora alterna entre as redes da identidade (Discord, Instagram, X, YouTube e TikTok), o holograma muda junto e clicar nela manda o link clicável no chat",
+  "Sky Wars: a picareta de escolher kit não gasta mais nem quebra ao bater ou quebrar blocos (sala de espera e cabines)",
+  "Sky Wars: clicar na picareta dentro da cabine abre o menu de kit sem fechar sozinho nem ficar piscando",
+  "Motor da rede atualizado (Spiritus e SpiritusCord 20261215a): anti-crash mais completo nos servidores e no proxy, bloqueio de pacote compactado gigante no proxy e hologramas/NPCs aparecendo certo para quem acabou de entrar",
+  "As atualizações agora também trazem o motor (spiritus.jar e SpiritusCord.jar): ele fica esperando e entra sozinho quando cada servidor ligar pelo SpiritusMC (o anterior fica guardado)",
+  "Correções de bugs e melhorias"
+ ],
+ "historico": [
+  {
+   "versao": "20261215-spiritus19",
+   "data": "15/12/2026",
+   "mudancas": [
+    "Segurança: quem entra pelo Minecraft pirata usando o nick de uma conta original agora sempre precisa da senha (antes a sessão por IP deixava entrar)",
+    "Conta que já entrou pelo original fica travada no original: pirata não entra nela nem sabendo a senha",
+    "Corrigido: reconectar rápido podia deixar o jogador sem login",
+    "Corrigido: o título da tela de confirmação do registro (lã verde) aparecia cortado; títulos longos de menus agora se ajustam sem cortar palavras",
+    "Log de atualização: o que mudou aparece no console de todos os servidores e do proxy, no /update e no SpiritusMC",
+    "Lobby: a cabeça do Discord agora alterna entre as redes da identidade (Discord, Instagram, X, YouTube e TikTok), o holograma muda junto e clicar nela manda o link clicável no chat",
+    "Sky Wars: a picareta de escolher kit não gasta mais nem quebra ao bater ou quebrar blocos (sala de espera e cabines)",
+    "Sky Wars: clicar na picareta dentro da cabine abre o menu de kit sem fechar sozinho nem ficar piscando",
+    "Motor da rede atualizado (Spiritus e SpiritusCord 20261215a): anti-crash mais completo nos servidores e no proxy, bloqueio de pacote compactado gigante no proxy e hologramas/NPCs aparecendo certo para quem acabou de entrar",
+    "As atualizações agora também trazem o motor (spiritus.jar e SpiritusCord.jar): ele fica esperando e entra sozinho quando cada servidor ligar pelo SpiritusMC (o anterior fica guardado)",
+    "Correções de bugs e melhorias"
+   ]
+  },
+  {
+   "versao": "20261215-spiritus18",
+   "data": "15/12/2026",
+   "mudancas": [
+    "Sistema de atualizações: aviso ao ligar, /update (Dono/Gerente) e o SpiritusMC atualiza tudo e reabre sozinho, tudo assinado pelo SpiritDEV",
+    "A rede avisa quando algum servidor está com o plugin desatualizado (mesmo desligado) e corrige com um clique ou /update sincronizar",
+    "Contas originais: quem troca de nick na Mojang entra com o nick novo e leva estatísticas, cargo, coins, amigos, clã e cosméticos",
+    "Verificação automática de conta original (sem /premium) e /spiritusauth renomear para a equipe",
+    "SpiritusMC: opções de evento de Natal e dia/noite pelo horário de Brasília (vale na rede toda, sem reiniciar)",
+    "SpiritusMC: modo terminal para VPS Linux sem tela (liga um por vez, controla a RAM, salas dormem)",
+    "SpiritusMC no Windows recompilado (bem menos alarme falso do Windows Defender)",
+    "Build Battle: bots com milhares de construções diferentes por tema, voando em volta e votando pela construção"
+   ]
+  }
  ],
  "arquivos": {
   "SpiritusPlugin.jar": {
-   "sha256": "9fa41c6edbf5f3baaaa0adf7db9a7254b604cd1b704c2a7752c2032cf7972fa8",
-   "tamanho": 3382605
+   "sha256": "3ecc9f7c7f8a9dd6e4504e9d700799882059ba0bc2623858ff5630edc6dae552",
+   "tamanho": 3396405
   },
   "SpiritusProxy.jar": {
-   "sha256": "c27bf39d336704a99046f28961a2fbb3d9c17847b60818d21968f61f72a06180",
-   "tamanho": 3516704
+   "sha256": "3765317bcc1275d1be302b1d649ee6cbdf24add3e63f876be7c7a685d3ac0eb0",
+   "tamanho": 3523973
   },
   "SpiritusMC.exe": {
-   "sha256": "f9fbf1b845d5e4dd6111ef665880e1b2d0590e1ad6365238dacf4eadb8c92302",
-   "tamanho": 9338232
+   "sha256": "36a2b6763a74b678f19cd5344227757866ba83e1018d3b7fbbef6c67b34d4040",
+   "tamanho": 9380216
   },
   "SpiritusMC-linux": {
-   "sha256": "3e0f44dcec96c860a9db4fdd00a96f6a5bcabb5c7409cfa7e59671a12aeca0e9",
-   "tamanho": 13789088
+   "sha256": "2b0b57d364dbc776226b3083c5d9e6a732c1c6d287676a52da2d27ce50882f46",
+   "tamanho": 13830176
+  }
+ },
+ "motores": {
+  "spiritus.jar": {
+   "versao": "20261215a",
+   "caminho": "motores/20261215a/spiritus.jar",
+   "sha256": "22b98f4f12795567da33ad553042524072e05a4f486e165f815c5bed9e51b78f",
+   "tamanho": 19418752
+  },
+  "SpiritusCord.jar": {
+   "versao": "20261215a",
+   "caminho": "motores/20261215a/SpiritusCord.jar",
+   "sha256": "bb30d621f4f2e73010fe96ea4fbb22ba475b2ba32028c8227e9f2870d932d8b1",
+   "tamanho": 20253219
   }
  }
 }
