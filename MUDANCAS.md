@@ -1,5 +1,8 @@
 # O que mudou em cada versão
 
+## 20261216-spiritus22 (16/12/2026)
+- Correção de bugs e melhorias
+
 ## 20261215-spiritus21 (15/12/2026)
 - Login: nick de conta original (Minecraft comprado) agora só entra pelo Minecraft original; pirata com esse nick é recusado com o aviso para usar outro nick (opção login.original-only no config do proxy)
 - Login: conta criada no Minecraft pirata continua de quem a criou, mesmo se alguém comprar ou trocar o nick de uma conta original para o mesmo nome; o dono de verdade liga as duas com /premium depois de entrar com a senha

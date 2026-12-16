@@ -1,12 +1,18 @@
 {
- "versao": "20261215-spiritus21",
- "pasta": "versoes/20261215-spiritus21/",
- "data": "15/12/2026",
+ "versao": "20261216-spiritus22",
+ "pasta": "versoes/20261216-spiritus22/",
+ "data": "16/12/2026",
  "mudancas": [
-  "Login: nick de conta original (Minecraft comprado) agora só entra pelo Minecraft original; pirata com esse nick é recusado com o aviso para usar outro nick (opção login.original-only no config do proxy)",
-  "Login: conta criada no Minecraft pirata continua de quem a criou, mesmo se alguém comprar ou trocar o nick de uma conta original para o mesmo nome; o dono de verdade liga as duas com /premium depois de entrar com a senha"
+  "Correção de bugs e melhorias"
  ],
  "historico": [
+  {
+   "versao": "20261216-spiritus22",
+   "data": "16/12/2026",
+   "mudancas": [
+    "Correção de bugs e melhorias"
+   ]
+  },
   {
    "versao": "20261215-spiritus21",
    "data": "15/12/2026",
@@ -57,19 +63,19 @@
  ],
  "arquivos": {
   "SpiritusPlugin.jar": {
-   "sha256": "b903ff8e626ba98c513d7ffcc57f7561d9ddc457617037ef5a7afa3985af5bf2",
-   "tamanho": 3396687
+   "sha256": "88c00fc0f3aa48277c5304f501567ed3b9d60c746d703bc06de6d49837612a87",
+   "tamanho": 3398463
   },
   "SpiritusProxy.jar": {
-   "sha256": "d856ba3edbaa1f5dae8658c674d5c903ea86982d5c08ae730b2b51faca78c03e",
-   "tamanho": 3526704
+   "sha256": "1302ab67559ce7bbdb8f446112cba8acbe87ed45f339519889546211c8423ae1",
+   "tamanho": 3527242
   },
   "SpiritusMC.exe": {
-   "sha256": "de743cd81880df7c96dc5c0b2c5bfa3c2ef90eceb42b7aa0566ae5a0688589da",
+   "sha256": "f5c7c0b3b2651d11f9b3e7f2decca77f19ada9cbef21149aa3257c932a44e35b",
    "tamanho": 9384312
   },
   "SpiritusMC-linux": {
-   "sha256": "fa97bf540e0e5c3b01e69add53e0acca52f605a3b90196fd9e533e1262acb4bd",
+   "sha256": "21074ed3644b4836cad0b60b62e42f7493ebb79c181d1a14737d0d9a5dd896de",
    "tamanho": 13834272
   }
  },
