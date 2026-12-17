@@ -1,5 +1,9 @@
 # O que mudou em cada versão
 
+## 20261217-spiritus25 (17/12/2026)
+- Implementação de Bed Fight, Fireball Fight e Bed Rush
+- Otimização e Melhorias no Launcher
+
 ## 20261216-spiritus23 (16/12/2026)
 - Melhoria geral no sistema de bots do Bed Wars e Sky Wars
 

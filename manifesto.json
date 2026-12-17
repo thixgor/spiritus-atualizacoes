@@ -1,11 +1,27 @@
 {
- "versao": "20261216-spiritus23",
- "pasta": "versoes/20261216-spiritus23/",
- "data": "16/12/2026",
+ "versao": "20261217-spiritus25",
+ "pasta": "versoes/20261217-spiritus25/",
+ "data": "17/12/2026",
  "mudancas": [
-  "Melhoria geral no sistema de bots do Bed Wars e Sky Wars"
+  "Implementação de Bed Fight, Fireball Fight e Bed Rush",
+  "Otimização e Melhorias no Launcher"
  ],
  "historico": [
+  {
+   "versao": "20261217-spiritus25",
+   "data": "17/12/2026",
+   "mudancas": [
+    "Implementação de Bed Fight, Fireball Fight e Bed Rush",
+    "Otimização e Melhorias no Launcher"
+   ]
+  },
+  {
+   "versao": "20261216-spiritus24",
+   "data": "16/12/2026",
+   "mudancas": [
+    "Correção: o SpiritusMC não fica mais pedindo para atualizar toda vez que abre"
+   ]
+  },
   {
    "versao": "20261216-spiritus23",
    "data": "16/12/2026",
@@ -70,20 +86,20 @@
  ],
  "arquivos": {
   "SpiritusPlugin.jar": {
-   "sha256": "9560bb4364346031d006531bb913e46ba32f41a81c7f30238a79201faecd0a10",
-   "tamanho": 3406330
+   "sha256": "9b836982d5462a3c5ea4edf2889a2c8f07a2f460e5b059449c311ffb06709eed",
+   "tamanho": 3430127
   },
   "SpiritusProxy.jar": {
-   "sha256": "698ce0e45930a48609d54c9f7b0f143d2f6f417cafd4a16013da6a5673ad21d8",
-   "tamanho": 3527273
+   "sha256": "dc0a6680d40020bf6197616573a2b32fd182d4ffca7813f0e9f4ac2517f14a86",
+   "tamanho": 3527647
   },
   "SpiritusMC.exe": {
-   "sha256": "30c33001da891faaec59f15b07aef97e3936c307c9bf7cf88ff4da7dd50f2634",
-   "tamanho": 9384312
+   "sha256": "0f2475ea9b513bafd89a748c5feb2f175f9ba4c81c2fc707df146bd53e2dd360",
+   "tamanho": 9456616
   },
   "SpiritusMC-linux": {
-   "sha256": "5e7d0bc2b4fdeaf5ae3d846e9ab515fbb8500968bcdc3c519c3422a3c698beeb",
-   "tamanho": 13834272
+   "sha256": "75a644c019dcc537cc5c3d16aa76bd325ca20cd0ae5a0cbb9cdcd4306af1189a",
+   "tamanho": 13907872
   }
  },
  "motores": {
@@ -99,5 +115,67 @@
    "sha256": "bb30d621f4f2e73010fe96ea4fbb22ba475b2ba32028c8227e9f2870d932d8b1",
    "tamanho": 20253219
   }
- }
+ },
+ "pacotes": [
+  {
+   "nome": "Bed Fight",
+   "caminho": "pacotes/20261217-spiritus25/bedfight.zip",
+   "sha256": "d4142e5d0656f54baca6948a4966312dbc97c7e38d01a72278d3adb3299e9c32",
+   "tamanho": 330613,
+   "salas": [
+    {
+     "nome": "bedfight-1v1",
+     "pasta": "Minigames/BedFight/BF-1v1",
+     "porta": 25617,
+     "grupo": "duels"
+    },
+    {
+     "nome": "bedfight-2v2",
+     "pasta": "Minigames/BedFight/BF-2v2",
+     "porta": 25618,
+     "grupo": "duels"
+    }
+   ]
+  },
+  {
+   "nome": "Fireball Fight",
+   "caminho": "pacotes/20261217-spiritus25/fireballfight.zip",
+   "sha256": "bd571adba2bf7d914f8dfae2424f70c260748f6fcd747e89eafd05962712e9ea",
+   "tamanho": 926797,
+   "salas": [
+    {
+     "nome": "fireball-1v1",
+     "pasta": "Minigames/FireballFight/FF-1v1",
+     "porta": 25619,
+     "grupo": "duels"
+    },
+    {
+     "nome": "fireball-2v2",
+     "pasta": "Minigames/FireballFight/FF-2v2",
+     "porta": 25620,
+     "grupo": "duels"
+    }
+   ]
+  },
+  {
+   "nome": "Bed Rush",
+   "caminho": "pacotes/20261217-spiritus25/bedrush.zip",
+   "sha256": "ea346e36067502892196e48b03d9a14c389b47e7e1fd990bb080a8ace9e8e8c9",
+   "tamanho": 247852,
+   "salas": [
+    {
+     "nome": "bedrush-1v1",
+     "pasta": "Minigames/BedRush/BR-1v1",
+     "porta": 25621,
+     "grupo": "duels"
+    },
+    {
+     "nome": "bedrush-2v2",
+     "pasta": "Minigames/BedRush/BR-2v2",
+     "porta": 25622,
+     "grupo": "duels"
+    }
+   ]
+  }
+ ]
 }
