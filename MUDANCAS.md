@@ -1,5 +1,8 @@
 # O que mudou em cada versão
 
+## 20261217-spiritus26 (17/12/2026)
+- Correção: o "Corrigir agora" do SpiritusMC agora baixa e instala os plugins novos quando nenhum servidor tem a versão nova
+
 ## 20261217-spiritus25 (17/12/2026)
 - Implementação de Bed Fight, Fireball Fight e Bed Rush
 - Otimização e Melhorias no Launcher
