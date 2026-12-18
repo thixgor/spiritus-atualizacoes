@@ -1,11 +1,18 @@
 {
- "versao": "20261217-spiritus27",
- "pasta": "versoes/20261217-spiritus27/",
- "data": "17/12/2026",
+ "versao": "20261218-spiritus28",
+ "pasta": "versoes/20261218-spiritus28/",
+ "data": "18/12/2026",
  "mudancas": [
-  "Correções no Bed Fight e no Fireball Fight"
+  "Correções no Fireball Fight e no Bed Rush"
  ],
  "historico": [
+  {
+   "versao": "20261218-spiritus28",
+   "data": "18/12/2026",
+   "mudancas": [
+    "Correções no Fireball Fight e no Bed Rush"
+   ]
+  },
   {
    "versao": "20261217-spiritus27",
    "data": "17/12/2026",
@@ -99,19 +106,19 @@
  ],
  "arquivos": {
   "SpiritusPlugin.jar": {
-   "sha256": "4e5c6ebba1fc24ac67ea8717399c68628f3365299628b07188a1ed9d5e675fec",
-   "tamanho": 3430148
+   "sha256": "f134cf7d66ad843f27dd6cac63ac91a58321c44f975d195b377ec42eaa74ba88",
+   "tamanho": 3431314
   },
   "SpiritusProxy.jar": {
-   "sha256": "8c1c084361367fb5b5f0819241dac635488248ee4c59a09f8a14813688776508",
-   "tamanho": 3527718
+   "sha256": "c93317a437c053e1cee464e5b0c7091847c8b697daa7b674de4d8e245bbd6991",
+   "tamanho": 3527733
   },
   "SpiritusMC.exe": {
-   "sha256": "26ea738e045e0a80f5ae91d62896a3f46eeba0e891cf7e722d74e64357726615",
+   "sha256": "6906806d19fddc1f94e93bee15a958b5bade25c0e7c734470bb30d23db90949d",
    "tamanho": 9458664
   },
   "SpiritusMC-linux": {
-   "sha256": "e9dfb7b1cebb095a7af37803b5066fa38797d6d6d3b75c2b4af22020399f6c16",
+   "sha256": "6858f96555605eff467e4bd68cd0d798e6d888ed619c00ba5777c062b6713997",
    "tamanho": 13910304
   }
  },
@@ -132,7 +139,7 @@
  "pacotes": [
   {
    "nome": "Bed Fight",
-   "caminho": "pacotes/20261217-spiritus27/bedfight.zip",
+   "caminho": "pacotes/20261218-spiritus28/bedfight.zip",
    "sha256": "d4142e5d0656f54baca6948a4966312dbc97c7e38d01a72278d3adb3299e9c32",
    "tamanho": 330613,
    "salas": [
@@ -152,7 +159,7 @@
   },
   {
    "nome": "Fireball Fight",
-   "caminho": "pacotes/20261217-spiritus27/fireballfight.zip",
+   "caminho": "pacotes/20261218-spiritus28/fireballfight.zip",
    "sha256": "bd571adba2bf7d914f8dfae2424f70c260748f6fcd747e89eafd05962712e9ea",
    "tamanho": 926797,
    "salas": [
@@ -172,7 +179,7 @@
   },
   {
    "nome": "Bed Rush",
-   "caminho": "pacotes/20261217-spiritus27/bedrush.zip",
+   "caminho": "pacotes/20261218-spiritus28/bedrush.zip",
    "sha256": "ea346e36067502892196e48b03d9a14c389b47e7e1fd990bb080a8ace9e8e8c9",
    "tamanho": 247852,
    "salas": [

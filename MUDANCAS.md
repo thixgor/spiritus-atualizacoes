@@ -1,5 +1,8 @@
 # O que mudou em cada versão
 
+## 20261218-spiritus28 (18/12/2026)
+- Correções no Fireball Fight e no Bed Rush
+
 ## 20261217-spiritus27 (17/12/2026)
 - Correções no Bed Fight e no Fireball Fight
 
