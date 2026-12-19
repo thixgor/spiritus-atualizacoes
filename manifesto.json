@@ -1,11 +1,20 @@
 {
- "versao": "20261218-spiritus28",
- "pasta": "versoes/20261218-spiritus28/",
- "data": "18/12/2026",
+ "versao": "20261219-spiritus29",
+ "pasta": "versoes/20261219-spiritus29/",
+ "data": "19/12/2026",
  "mudancas": [
-  "Correções no Fireball Fight e no Bed Rush"
+  "Novo: instalador da rede no SpiritusMC (instala a rede completa e atualizada em qualquer pasta)",
+  "Correção: servidores no Linux agora ligam certo já na primeira vez"
  ],
  "historico": [
+  {
+   "versao": "20261219-spiritus29",
+   "data": "19/12/2026",
+   "mudancas": [
+    "Novo: instalador da rede no SpiritusMC (instala a rede completa e atualizada em qualquer pasta)",
+    "Correção: servidores no Linux agora ligam certo já na primeira vez"
+   ]
+  },
   {
    "versao": "20261218-spiritus28",
    "data": "18/12/2026",
@@ -106,20 +115,20 @@
  ],
  "arquivos": {
   "SpiritusPlugin.jar": {
-   "sha256": "f134cf7d66ad843f27dd6cac63ac91a58321c44f975d195b377ec42eaa74ba88",
-   "tamanho": 3431314
+   "sha256": "a825e38a4aa2c27cc15881da029edb7227f3c0d3eded0b1978b03aac7834547e",
+   "tamanho": 3431383
   },
   "SpiritusProxy.jar": {
-   "sha256": "c93317a437c053e1cee464e5b0c7091847c8b697daa7b674de4d8e245bbd6991",
-   "tamanho": 3527733
+   "sha256": "8097cfc7bf9e0f9394818cb7f340558c6da6055afb5a5f7372a2eca9398d34b5",
+   "tamanho": 3527802
   },
   "SpiritusMC.exe": {
-   "sha256": "6906806d19fddc1f94e93bee15a958b5bade25c0e7c734470bb30d23db90949d",
-   "tamanho": 9458664
+   "sha256": "cb0707f8977c51309ee98229b8189222e72373e6caa65016bd4f3f713194ea38",
+   "tamanho": 9730024
   },
   "SpiritusMC-linux": {
-   "sha256": "6858f96555605eff467e4bd68cd0d798e6d888ed619c00ba5777c062b6713997",
-   "tamanho": 13910304
+   "sha256": "3960c502e64563a840f652503ddf4896655f7080d41f741b705f537d024cf23a",
+   "tamanho": 14184736
   }
  },
  "motores": {
@@ -139,7 +148,7 @@
  "pacotes": [
   {
    "nome": "Bed Fight",
-   "caminho": "pacotes/20261218-spiritus28/bedfight.zip",
+   "caminho": "pacotes/20261219-spiritus29/bedfight.zip",
    "sha256": "d4142e5d0656f54baca6948a4966312dbc97c7e38d01a72278d3adb3299e9c32",
    "tamanho": 330613,
    "salas": [
@@ -159,7 +168,7 @@
   },
   {
    "nome": "Fireball Fight",
-   "caminho": "pacotes/20261218-spiritus28/fireballfight.zip",
+   "caminho": "pacotes/20261219-spiritus29/fireballfight.zip",
    "sha256": "bd571adba2bf7d914f8dfae2424f70c260748f6fcd747e89eafd05962712e9ea",
    "tamanho": 926797,
    "salas": [
@@ -179,7 +188,7 @@
   },
   {
    "nome": "Bed Rush",
-   "caminho": "pacotes/20261218-spiritus28/bedrush.zip",
+   "caminho": "pacotes/20261219-spiritus29/bedrush.zip",
    "sha256": "ea346e36067502892196e48b03d9a14c389b47e7e1fd990bb080a8ace9e8e8c9",
    "tamanho": 247852,
    "salas": [
@@ -197,5 +206,11 @@
     }
    ]
   }
- ]
+ ],
+ "instalador": {
+  "id": "base-20261219",
+  "caminho": "instalador/base-20261219/indice.json",
+  "sha256": "52da4c35be6e8dbb66611b21f1378406395b70ac676e4bd79e0e4ad50cbc2d0a",
+  "tamanho": 448877
+ }
 }

@@ -1,5 +1,9 @@
 # O que mudou em cada versão
 
+## 20261219-spiritus29 (19/12/2026)
+- Novo: instalador da rede no SpiritusMC (instala a rede completa e atualizada em qualquer pasta)
+- Correção: servidores no Linux agora ligam certo já na primeira vez
+
 ## 20261218-spiritus28 (18/12/2026)
 - Correções no Fireball Fight e no Bed Rush
 
