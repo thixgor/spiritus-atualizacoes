@@ -1,5 +1,8 @@
 # O que mudou em cada versão
 
+## 20261219-spiritus30 (19/12/2026)
+- Correções e melhorias gerais
+
 ## 20261219-spiritus29 (19/12/2026)
 - Novo: instalador da rede no SpiritusMC (instala a rede completa e atualizada em qualquer pasta)
 - Correção: servidores no Linux agora ligam certo já na primeira vez
