@@ -1,5 +1,9 @@
 # O que mudou em cada versão
 
+## 20261221-spiritus31 (21/12/2026)
+- Novo modo no Duels: Block Fight (1v1 e 2v2), com 3 mapas
+- Correção: bots agora completam a sala de 8 do Block Sumô
+
 ## 20261219-spiritus30 (19/12/2026)
 - Correções e melhorias gerais
 

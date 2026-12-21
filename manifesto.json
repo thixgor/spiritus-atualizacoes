@@ -1,11 +1,20 @@
 {
- "versao": "20261219-spiritus30",
- "pasta": "versoes/20261219-spiritus30/",
- "data": "19/12/2026",
+ "versao": "20261221-spiritus31",
+ "pasta": "versoes/20261221-spiritus31/",
+ "data": "21/12/2026",
  "mudancas": [
-  "Correções e melhorias gerais"
+  "Novo modo no Duels: Block Fight (1v1 e 2v2), com 3 mapas",
+  "Correção: bots agora completam a sala de 8 do Block Sumô"
  ],
  "historico": [
+  {
+   "versao": "20261221-spiritus31",
+   "data": "21/12/2026",
+   "mudancas": [
+    "Novo modo no Duels: Block Fight (1v1 e 2v2), com 3 mapas",
+    "Correção: bots agora completam a sala de 8 do Block Sumô"
+   ]
+  },
   {
    "versao": "20261219-spiritus30",
    "data": "19/12/2026",
@@ -121,19 +130,19 @@
  ],
  "arquivos": {
   "SpiritusPlugin.jar": {
-   "sha256": "94c1f92cb2f83924e6bf8f3fb30c922f160ae2996d8471d342b357a36f1bbbee",
-   "tamanho": 3431405
+   "sha256": "8fe50aae284ee7e716f99d467799bf4b7150ea7418c91f96c4af746bec78986b",
+   "tamanho": 3497086
   },
   "SpiritusProxy.jar": {
-   "sha256": "23ddc6aadc5155954c0e5a35dcf0aca22f94a45683ee4def7389f704b19b07cc",
-   "tamanho": 3528343
+   "sha256": "6d90d9b716da99b960584a280c08ece11501565186186305264d538dcd19e54c",
+   "tamanho": 3528441
   },
   "SpiritusMC.exe": {
-   "sha256": "18067573eb3239795fbaca1380d7d06f4f0481901e8efcbba715904c5ffad74a",
+   "sha256": "39c1ac0730c553eecca85c41eb6988269e12bb1bf5a60077e86c7cf0ff73f613",
    "tamanho": 9736680
   },
   "SpiritusMC-linux": {
-   "sha256": "1b29e7aad60e8f01701178a7e574fe226f22f3acf9de7d0809074db315c263d2",
+   "sha256": "afe98ddab0465611327514a1a35adae37c4a5c7e10c5a16337b78c9cdd49ea97",
    "tamanho": 14190624
   }
  },
@@ -154,7 +163,7 @@
  "pacotes": [
   {
    "nome": "Bed Fight",
-   "caminho": "pacotes/20261219-spiritus30/bedfight.zip",
+   "caminho": "pacotes/20261221-spiritus31/bedfight.zip",
    "sha256": "d4142e5d0656f54baca6948a4966312dbc97c7e38d01a72278d3adb3299e9c32",
    "tamanho": 330613,
    "salas": [
@@ -174,7 +183,7 @@
   },
   {
    "nome": "Fireball Fight",
-   "caminho": "pacotes/20261219-spiritus30/fireballfight.zip",
+   "caminho": "pacotes/20261221-spiritus31/fireballfight.zip",
    "sha256": "bd571adba2bf7d914f8dfae2424f70c260748f6fcd747e89eafd05962712e9ea",
    "tamanho": 926797,
    "salas": [
@@ -194,7 +203,7 @@
   },
   {
    "nome": "Bed Rush",
-   "caminho": "pacotes/20261219-spiritus30/bedrush.zip",
+   "caminho": "pacotes/20261221-spiritus31/bedrush.zip",
    "sha256": "ea346e36067502892196e48b03d9a14c389b47e7e1fd990bb080a8ace9e8e8c9",
    "tamanho": 247852,
    "salas": [
