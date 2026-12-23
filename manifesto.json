@@ -1,12 +1,49 @@
 {
- "versao": "20261221-spiritus31",
- "pasta": "versoes/20261221-spiritus31/",
- "data": "21/12/2026",
+ "versao": "20261222-spiritus35",
+ "pasta": "versoes/20261222-spiritus35/",
+ "data": "22/12/2026",
  "mudancas": [
-  "Novo modo no Duels: Block Fight (1v1 e 2v2), com 3 mapas",
-  "Correção: bots agora completam a sala de 8 do Block Sumô"
+  "Rede inteira mais leve: menos processador e menos memória",
+  "Servidores ligam mais rápido",
+  "Melhorias gerais e correções"
  ],
  "historico": [
+  {
+   "versao": "20261222-spiritus35",
+   "data": "22/12/2026",
+   "mudancas": [
+    "Rede inteira mais leve: menos processador e menos memória",
+    "Servidores ligam mais rápido",
+    "Melhorias gerais e correções"
+   ]
+  },
+  {
+   "versao": "20261222-spiritus34",
+   "data": "22/12/2026",
+   "mudancas": [
+    "Servidores mais leves e rápidos em todos os modos",
+    "Fim da travada no começo das partidas de Bed Wars",
+    "Melhorias gerais e correções"
+   ]
+  },
+  {
+   "versao": "20261222-spiritus33",
+   "data": "22/12/2026",
+   "mudancas": [
+    "Entrada nas salas quase instantânea: standby refeito",
+    "Salas extras abrem muito mais rápido e na hora certa",
+    "Servidores ligam mais rápido"
+   ]
+  },
+  {
+   "versao": "20261222-spiritus32",
+   "data": "22/12/2026",
+   "mudancas": [
+    "Melhoria geral nos bots de todos os minigames",
+    "Correção: agora dá para colocar bloco em volta da cama no Bed Wars",
+    "Block Fight aparece no launcher"
+   ]
+  },
   {
    "versao": "20261221-spiritus31",
    "data": "21/12/2026",
@@ -130,28 +167,28 @@
  ],
  "arquivos": {
   "SpiritusPlugin.jar": {
-   "sha256": "8fe50aae284ee7e716f99d467799bf4b7150ea7418c91f96c4af746bec78986b",
-   "tamanho": 3497086
+   "sha256": "c73de50f17da481fd2dda20c716d2c817ac9d387d4e05ca967bc8064a96a5891",
+   "tamanho": 3597180
   },
   "SpiritusProxy.jar": {
-   "sha256": "6d90d9b716da99b960584a280c08ece11501565186186305264d538dcd19e54c",
-   "tamanho": 3528441
+   "sha256": "2f9d6002ad6d5bbb04808a86c119c53bb76da899a6f5c242609cfa3b1fa82666",
+   "tamanho": 3531064
   },
   "SpiritusMC.exe": {
-   "sha256": "39c1ac0730c553eecca85c41eb6988269e12bb1bf5a60077e86c7cf0ff73f613",
-   "tamanho": 9736680
+   "sha256": "757066deeb6578a2c92a8ed9a296117b2629fc1e847b145caccdfae80dafd016",
+   "tamanho": 9758696
   },
   "SpiritusMC-linux": {
-   "sha256": "afe98ddab0465611327514a1a35adae37c4a5c7e10c5a16337b78c9cdd49ea97",
-   "tamanho": 14190624
+   "sha256": "e528ebd97fbb4bc09dadebd0e72433f6b17c63ed48dc97fcb3ff4e83ec42d676",
+   "tamanho": 14213728
   }
  },
  "motores": {
   "spiritus.jar": {
-   "versao": "20261215a",
-   "caminho": "motores/20261215a/spiritus.jar",
-   "sha256": "22b98f4f12795567da33ad553042524072e05a4f486e165f815c5bed9e51b78f",
-   "tamanho": 19418752
+   "versao": "20261222b",
+   "caminho": "motores/20261222b/spiritus.jar",
+   "sha256": "9e69605fbc511c47f6d4f6cf433d80554fc6a28490619916558b04ce39a23148",
+   "tamanho": 19421910
   },
   "SpiritusCord.jar": {
    "versao": "20261215a",
@@ -163,7 +200,7 @@
  "pacotes": [
   {
    "nome": "Bed Fight",
-   "caminho": "pacotes/20261221-spiritus31/bedfight.zip",
+   "caminho": "pacotes/20261222-spiritus35/bedfight.zip",
    "sha256": "d4142e5d0656f54baca6948a4966312dbc97c7e38d01a72278d3adb3299e9c32",
    "tamanho": 330613,
    "salas": [
@@ -183,7 +220,7 @@
   },
   {
    "nome": "Fireball Fight",
-   "caminho": "pacotes/20261221-spiritus31/fireballfight.zip",
+   "caminho": "pacotes/20261222-spiritus35/fireballfight.zip",
    "sha256": "bd571adba2bf7d914f8dfae2424f70c260748f6fcd747e89eafd05962712e9ea",
    "tamanho": 926797,
    "salas": [
@@ -203,7 +240,7 @@
   },
   {
    "nome": "Bed Rush",
-   "caminho": "pacotes/20261221-spiritus31/bedrush.zip",
+   "caminho": "pacotes/20261222-spiritus35/bedrush.zip",
    "sha256": "ea346e36067502892196e48b03d9a14c389b47e7e1fd990bb080a8ace9e8e8c9",
    "tamanho": 247852,
    "salas": [
